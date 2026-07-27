@@ -266,7 +266,7 @@ export default function App() {
                 ),
               )}
             </div>
-            <span className="filter-hint">( click to filter )</span>
+            {/* <span className="filter-hint">( click to filter )</span> */}
           </div>
 
           <div className="skills-grid">
